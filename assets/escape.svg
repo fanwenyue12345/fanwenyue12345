@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160" stroke-linecap="round" stroke-linejoin="round">
+<title>A particle trajectory through a gap between fibers</title>
+<path d="M173.0,57.0 145.0,22.0 83.0,31.0 51.0,74.0 78.0,124.0 141.0,139.0 169.0,100.0" fill="#70b4ec" stroke="none" stroke-width="0" fill-opacity=".13"/>
+<path d="M173.0,57.0 223.0,27.0" fill="none" stroke="#75b1ea" stroke-width="3.3" />
+<path d="M145.0,22.0 154.0,6.0" fill="none" stroke="#75b1ea" stroke-width="3.3" />
+<path d="M83.0,31.0 62.0,10.0" fill="none" stroke="#75b1ea" stroke-width="3.3" />
+<path d="M51.0,74.0 28.0,85.0" fill="none" stroke="#75b1ea" stroke-width="3.3" />
+<path d="M78.0,124.0 61.0,144.0" fill="none" stroke="#75b1ea" stroke-width="3.3" />
+<path d="M141.0,139.0 165.0,154.0" fill="none" stroke="#75b1ea" stroke-width="3.3" />
+<path d="M169.0,100.0 230.0,135.0" fill="none" stroke="#75b1ea" stroke-width="3.3" />
+<path d="M83.0,31.0 64.0,74.0 88.0,115.0 138.0,122.0 157.0,97.0" fill="none" stroke="#aec8e5" stroke-width="2.6" stroke-dasharray="4.5 6"/>
+<path d="M173.0,57.0 145.0,22.0 83.0,31.0 51.0,74.0 78.0,124.0 141.0,139.0 169.0,100.0" fill="none" stroke="#417ebc" stroke-width="4.7" />
+<circle cx="173.0" cy="57.0" r="6.3" fill="#23578c" />
+<circle cx="145.0" cy="22.0" r="6.3" fill="#23578c" />
+<circle cx="83.0" cy="31.0" r="6.3" fill="#23578c" />
+<circle cx="51.0" cy="74.0" r="6.3" fill="#23578c" />
+<circle cx="78.0" cy="124.0" r="6.3" fill="#23578c" />
+<circle cx="141.0" cy="139.0" r="6.3" fill="#23578c" />
+<circle cx="169.0" cy="100.0" r="6.3" fill="#23578c" />
+<path d="M81.0,81.0 101.0,58.0 122.0,68.0 108.0,98.0 87.0,102.0 81.0,86.0 139.0,96.0 149.0,79.0 130.0,47.0 118.0,59.0 135.0,79.0 179.0,75.0 191.0,56.0 205.0,64.0 232.0,41.0" fill="none" stroke="#f4662d" stroke-width="4.9" />
+<circle cx="81.0" cy="81.0" r="8.2" fill="#f4662d" />
+<circle cx="81.0" cy="81.0" r="4.2" fill="white" />
+<circle cx="232.0" cy="41.0" r="11" fill="#f4662d" />
+</svg>

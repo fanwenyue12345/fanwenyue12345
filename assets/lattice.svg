@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160" stroke-linecap="round" stroke-linejoin="round">
+<title>Nearest-neighbor walk on a square lattice with missing bonds</title>
+<path d="M44.0,18.0 75.0,18.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M44.0,18.0 44.0,49.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M44.0,49.0 44.0,80.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M44.0,80.0 44.0,111.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M44.0,111.0 75.0,111.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M75.0,18.0 106.0,18.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M75.0,18.0 75.0,49.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M75.0,49.0 75.0,80.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M75.0,80.0 106.0,80.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M75.0,111.0 106.0,111.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M75.0,142.0 106.0,142.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M106.0,18.0 137.0,18.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M106.0,18.0 106.0,49.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M106.0,49.0 137.0,49.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M106.0,49.0 106.0,80.0" fill="none" stroke="#75b1ea" stroke-width="3.8" />
+<path d="M106.0,80.0 137.0,80.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M106.0,80.0 106.0,111.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M106.0,111.0 106.0,142.0" fill="none" stroke="#75b1ea" stroke-width="3.8" />
+<path d="M106.0,142.0 137.0,142.0" fill="none" stroke="#75b1ea" stroke-width="3.8" />
+<path d="M137.0,18.0 168.0,18.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M137.0,49.0 168.0,49.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M137.0,49.0 137.0,80.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M137.0,80.0 137.0,111.0" fill="none" stroke="#75b1ea" stroke-width="3.8" />
+<path d="M137.0,111.0 137.0,142.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M168.0,18.0 199.0,18.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M168.0,80.0 199.0,80.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M168.0,80.0 168.0,111.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M168.0,111.0 199.0,111.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M168.0,111.0 168.0,142.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M168.0,142.0 199.0,142.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M199.0,18.0 230.0,18.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M199.0,18.0 199.0,49.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M199.0,49.0 230.0,49.0" fill="none" stroke="#75b1ea" stroke-width="3.8" />
+<path d="M199.0,80.0 199.0,111.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M199.0,111.0 230.0,111.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<path d="M199.0,111.0 199.0,142.0" fill="none" stroke="#75b1ea" stroke-width="3.8" />
+<path d="M199.0,142.0 230.0,142.0" fill="none" stroke="#aec8e5" stroke-width="3.8" />
+<path d="M230.0,80.0 230.0,111.0" fill="none" stroke="#75b1ea" stroke-width="3.8" />
+<path d="M230.0,111.0 230.0,142.0" fill="none" stroke="#417ebc" stroke-width="3.8" />
+<circle cx="44.0" cy="18.0" r="4.7" fill="#417ebc" />
+<circle cx="44.0" cy="49.0" r="4.7" fill="#417ebc" />
+<circle cx="44.0" cy="80.0" r="4.7" fill="#417ebc" />
+<circle cx="44.0" cy="111.0" r="4.7" fill="#417ebc" />
+<circle cx="44.0" cy="142.0" r="4.7" fill="#417ebc" />
+<circle cx="75.0" cy="18.0" r="4.7" fill="#417ebc" />
+<circle cx="75.0" cy="49.0" r="4.7" fill="#23578c" />
+<circle cx="75.0" cy="80.0" r="4.7" fill="#417ebc" />
+<circle cx="75.0" cy="111.0" r="4.7" fill="#23578c" />
+<circle cx="75.0" cy="142.0" r="4.7" fill="#23578c" />
+<circle cx="106.0" cy="18.0" r="4.7" fill="#417ebc" />
+<circle cx="106.0" cy="49.0" r="4.7" fill="#417ebc" />
+<circle cx="106.0" cy="80.0" r="4.7" fill="#417ebc" />
+<circle cx="106.0" cy="111.0" r="4.7" fill="#417ebc" />
+<circle cx="106.0" cy="142.0" r="4.7" fill="#417ebc" />
+<circle cx="137.0" cy="18.0" r="4.7" fill="#23578c" />
+<circle cx="137.0" cy="49.0" r="4.7" fill="#417ebc" />
+<circle cx="137.0" cy="80.0" r="4.7" fill="#417ebc" />
+<circle cx="137.0" cy="111.0" r="4.7" fill="#417ebc" />
+<circle cx="137.0" cy="142.0" r="4.7" fill="#417ebc" />
+<circle cx="168.0" cy="18.0" r="4.7" fill="#417ebc" />
+<circle cx="168.0" cy="49.0" r="4.7" fill="#417ebc" />
+<circle cx="168.0" cy="80.0" r="4.7" fill="#417ebc" />
+<circle cx="168.0" cy="111.0" r="4.7" fill="#23578c" />
+<circle cx="168.0" cy="142.0" r="4.7" fill="#417ebc" />
+<circle cx="199.0" cy="18.0" r="4.7" fill="#417ebc" />
+<circle cx="199.0" cy="49.0" r="4.7" fill="#23578c" />
+<circle cx="199.0" cy="80.0" r="4.7" fill="#417ebc" />
+<circle cx="199.0" cy="111.0" r="4.7" fill="#417ebc" />
+<circle cx="199.0" cy="142.0" r="4.7" fill="#417ebc" />
+<circle cx="230.0" cy="18.0" r="4.7" fill="#417ebc" />
+<circle cx="230.0" cy="49.0" r="4.7" fill="#417ebc" />
+<circle cx="230.0" cy="80.0" r="4.7" fill="#23578c" />
+<circle cx="230.0" cy="111.0" r="4.7" fill="#23578c" />
+<circle cx="230.0" cy="142.0" r="4.7" fill="#417ebc" />
+<path d="M44.0,111.0 75.0,111.0 75.0,80.0 106.0,80.0 106.0,111.0 137.0,111.0 137.0,80.0 137.0,49.0 168.0,49.0 168.0,18.0 199.0,18.0 199.0,49.0 199.0,80.0 230.0,80.0" fill="none" stroke="#f4662d" stroke-width="6.2" />
+<circle cx="44.0" cy="111.0" r="4.5" fill="#f4662d" />
+<circle cx="75.0" cy="111.0" r="4.5" fill="#f4662d" />
+<circle cx="75.0" cy="80.0" r="4.5" fill="#f4662d" />
+<circle cx="106.0" cy="80.0" r="4.5" fill="#f4662d" />
+<circle cx="106.0" cy="111.0" r="4.5" fill="#f4662d" />
+<circle cx="137.0" cy="111.0" r="4.5" fill="#f4662d" />
+<circle cx="137.0" cy="80.0" r="4.5" fill="#f4662d" />
+<circle cx="137.0" cy="49.0" r="4.5" fill="#f4662d" />
+<circle cx="168.0" cy="49.0" r="4.5" fill="#f4662d" />
+<circle cx="168.0" cy="18.0" r="4.5" fill="#f4662d" />
+<circle cx="199.0" cy="18.0" r="4.5" fill="#f4662d" />
+<circle cx="199.0" cy="49.0" r="4.5" fill="#f4662d" />
+<circle cx="199.0" cy="80.0" r="4.5" fill="#f4662d" />
+<circle cx="230.0" cy="80.0" r="4.5" fill="#f4662d" />
+<circle cx="44.0" cy="111.0" r="9.2" fill="#f4662d" />
+<circle cx="44.0" cy="111.0" r="4.9" fill="white" />
+<circle cx="230.0" cy="80.0" r="10.4" fill="#f4662d" />
+</svg>
